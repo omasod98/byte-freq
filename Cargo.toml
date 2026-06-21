@@ -1,0 +1,17 @@
+[package]
+name = "byte-freq"
+version = "0.1.0"
+edition = "2021"
+authors = ["omasod98"]
+license = "MIT"
+description = "Byte frequency table and entropy CLI"
+
+[dependencies]
+
+[lib]
+name = "bfreq"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bfreq"
+path = "src/main.rs"
